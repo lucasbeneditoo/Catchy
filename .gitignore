@@ -432,3 +432,9 @@ FodyWeavers.xsd
 *.db
 *.db-shm
 *.db-wal
+
+# Linux file manager
+.directory
+
+# macOS
+.DS_Store
